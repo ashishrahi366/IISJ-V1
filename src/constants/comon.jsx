@@ -98,6 +98,29 @@ Her guiding philosophy:
     `,
     linkedin: "https://www.linkedin.com/in/ericrogermartin/",
   },
+//   {
+//     id: 4,
+//     image: member4,
+//     name: "Mritunjay Kumar",
+//     role: "Technical Admin",
+//     designation: [
+//       "documentary photographer, filmmaker, visual artist and development communication practitioner",
+//     ],
+//     desc: `Mritunjay Kumar is a documentary photographer, filmmaker, visual artist and development communication practitioner working at the intersection of people, place and social change.`,
+//     longDescription: `
+// Ashish is a dedicated Technology Volunteer and Technical Lead at the International Institute for Social Justice (IISJ), where he oversees
+// the organization's website development, digital platforms, and core technical infrastructure. He plays a key role in designing, 
+// developing, and maintaining technology solutions that enhance IISJ's ability to connect with communities, partners, supporters worldwide.
+
+// By combining technology with purpose, Ashish helps transform ideas into accessible digital experiences that strengthen community 
+// engagement, expand outreach, and support the flagship initiatives of IISJ—including the Movement for Scavenger Community (MSC), 
+// Avarna Education & Training Foundation.
+// His contribution reflects the belief that technology can be a powerful force for social change, enabling organizations to reach more
+// people, inspire collective action, and create lasting impact. Through his voluntary service, Ashish demonstrates how professional
+// skills can be used to empower communities and support a more inclusive, equitable, and just society.
+// `,
+//     linkedin: "https://www.linkedin.com/in/",
+//   },
   {
     id: 4,
     image: member4,
@@ -418,8 +441,7 @@ export const leaderSectionLeadersData = [
   },
   {
     name: "Judge Jerlie Luis Requerme",
-    designation:
-      "judge, law professor, and civic leader",
+    designation: "judge, law professor, and civic leader",
     image: leader4,
     description: `
     Judge Jerlie Luis Requerme is a Philippine judge, law professor, and civic leader with over two decades of experience in the legal 
@@ -432,12 +454,14 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Ambassador Michael C. Polt",
-    designation:
-      "diplomat and leadership educator",
+    designation: "diplomat and leadership educator",
     image: leader5,
     description: `
     Ambassador Michael C. Polt is a distinguished American diplomat and leadership educator with more than three decades of experience 
-    in diplomacy, international affairs, public service, and leadership development.Ambassador Polt has been an important influence on Dr. Vimal Kumar’s leadership journey and the leadership philosophy of the International Institute for Social Justice (IISJ). Through his engagement with the McCain Institute’s Next Generation Leaders program, Dr. Kumar was deeply influenced by the principles of character-driven leadership—doing the right thing, the right way, for the right reasons.
+    in diplomacy, international affairs, public service, and leadership development.Ambassador Polt has been an important influence on 
+    Dr. Vimal Kumar’s leadership journey and the leadership philosophy of the International Institute for Social Justice (IISJ). Through
+    his engagement with the McCain Institute’s Next Generation Leaders program, Dr. Kumar was deeply influenced by the principles of 
+    character-driven leadership—doing the right thing, the right way, for the right reasons.
     `,
   },
 ];

@@ -17,16 +17,11 @@ import { motion } from "framer-motion";
 import { FaLinkedinIn } from "react-icons/fa";
 
 // import { advisoryBoardData } from "../../constants/advisoryBoardData";
-import member1 from "../../assets/pages/Tee3.jpeg";
-import member2 from "../../assets/pages/Tee3.jpeg";
-import member3 from "../../assets/pages/Tee3.jpeg";
-import member4 from "../../assets/pages/Tee3.jpeg";
-import member5 from "../../assets/pages/Tee3.jpeg";
-import member6 from "../../assets/pages/Tee3.jpeg";
-import member7 from "../../assets/pages/Tee3.jpeg";
-import member8 from "../../assets/pages/Tee3.jpeg";
-import member9 from "../../assets/pages/Tee3.jpeg";
-import member10 from "../../assets/pages/Tee3.jpeg";
+import member1 from "../../assets/pages/Mritunjay.jpg";
+import member2 from "../../assets/pages/Lakshmi_photo_small.jpg";
+import member3 from "../../assets/pages/Arti_edt.jpg";
+import member4 from "../../assets/pages/Gopal.jpg";
+import member5 from "../../assets/pages/Purva.JPG";
 
 const MotionCard = motion(Card);
 
@@ -35,83 +30,48 @@ export default function AdvisoryBoardSection() {
     {
       id: 1,
       image: member1,
-      name: "Dr. Sarah Johnson",
-      designation: "Global Social Justice Advisor",
-      desc: "Supporting international partnerships and strategic growth initiatives.",
+      name: "Mritunjay Kumar",
+      designation: "Documentary photographer, filmmaker, visual artist",
+      desc: "Mritunjay Kumar is a documentary photographer, filmmaker, visual artist and development communication practitioner working at the intersection of people, place and social change. His long-term practice explores migration, livelihoods, ecology, memory, rural transformation and development, often working with rural, Indigenous and marginalized communities.",
       linkedin: "https://linkedin.com",
     },
     {
       id: 2,
       image: member2,
-      name: "Prof. Michael Brown",
-      designation: "Education & Research Advisor",
-      desc: "Guiding educational innovation and research excellence.",
+      name: "Lakshmi",
+      designation: "Tech, corporate, arts and social impact Advisor",
+      desc: `Lakshmi Menon P has diverse experience, from tech, corporate, arts and social impact. She is
+currently working in the waste management sector, focusing on intersections of climate,
+livelihood and just/ethical labor practices. She is based in Bengaluru, and completed her
+engineering in electronics and masters in climate change and sustainability.`,
       linkedin: "https://linkedin.com",
     },
     {
       id: 3,
       image: member3,
-      name: "Amit Verma",
-      designation: "Leadership Development Advisor",
-      desc: "Strengthening leadership pathways for emerging changemakers.",
+      name: "Arti",
+      designation: "natural farming",
+      desc: `Arti is exploring and learning natural farming in Pondicherry. She is a conscious consumer and wanted to protect the world 
+      from harmful chemicals and pesticides in food. She is a passionate learner, ELT (English Language Teaching) `,
       linkedin: "https://linkedin.com",
     },
     {
       id: 4,
       image: member4,
-      name: "Dr. Rebecca Hall",
-      designation: "Public Policy Advisor",
-      desc: "Supporting policy engagement and institutional development.",
+      name: "Gopal",
+      designation: "Director – Ecosystems & Partnerships for ASPIRe",
+      desc: `Gopal Garg is currently the Director – Ecosystems & Partnerships for ASPIRe at Ashoka, a global accelerator supporting Ashoka Fellows to achieve systemic and exponential impact. He engages with Social Entrepreneurs to reimagine their missions using changemaking networks and open‑source approaches, moving beyond organizational growth and toward population‑level transformation.`,
       linkedin: "https://linkedin.com",
     },
     {
       id: 5,
       image: member5,
-      name: "James Wilson",
-      designation: "Entrepreneurship Advisor",
-      desc: "Promoting social enterprise and sustainable livelihoods.",
+      name: "Purva",
+      designation: "human rights and social impact practitioner, researcher, writer",
+      desc: `Purva Gupta is a human rights and social impact practitioner, researcher, writer and facilitator with around 18 years of experience across civil society, international development and organizational leadership. She has worked across 30 countries with civil society`,
       linkedin: "https://linkedin.com",
     },
-    {
-      id: 6,
-      image: member6,
-      name: "Dr. Priya Sharma",
-      designation: "Community Development Advisor",
-      desc: "Advancing community-led solutions and inclusive growth.",
-      linkedin: "https://linkedin.com",
-    },
-    {
-      id: 7,
-      image: member7,
-      name: "David Anderson",
-      designation: "International Partnerships Advisor",
-      desc: "Building collaborative networks across countries and sectors.",
-      linkedin: "https://linkedin.com",
-    },
-    {
-      id: 8,
-      image: member8,
-      name: "Dr. Neha Kapoor",
-      designation: "Fellowship Programs Advisor",
-      desc: "Supporting youth leadership and fellowship initiatives.",
-      linkedin: "https://linkedin.com",
-    },
-    {
-      id: 9,
-      image: member9,
-      name: "John Matthews",
-      designation: "Innovation Advisor",
-      desc: "Driving innovation and impact-oriented organizational growth.",
-      linkedin: "https://linkedin.com",
-    },
-    {
-      id: 10,
-      image: member10,
-      name: "Anjali Singh",
-      designation: "Social Impact Advisor",
-      desc: "Strengthening impact measurement and strategic planning.",
-      linkedin: "https://linkedin.com",
-    },
+    
   ];
 
   return (

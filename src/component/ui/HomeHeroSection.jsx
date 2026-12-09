@@ -19,7 +19,7 @@ import { FaArrowRight, FaChevronDown, FaChevronUp } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 import logo from "../../assets/home/IISJ_Logo-Full.png";
-import mainHero1 from "../../assets/home/TestHomepage.jpeg";
+import mainHero1 from "../../assets/home/newHomepage.jpeg";
 import mainHero2 from "../../assets/home/heroTest.avif";
 
 const MotionBox = motion(Box);
