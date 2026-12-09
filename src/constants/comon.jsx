@@ -386,6 +386,8 @@ export const homeServicesSectionData = [
 
 import leader1 from "../assets/pages/VimalLeaderNew.jpeg";
 import leader2 from "../assets/pages/kaoriLeaderNew.jpeg";
+import leader4 from "../assets/pages/Jerlie_judge_pic.jpeg";
+import leader5 from "../assets/pages/polt.png";
 import leader3 from "../assets/home/EricLeader.webp";
 export const leaderSectionLeadersData = [
   {
@@ -413,6 +415,30 @@ export const leaderSectionLeadersData = [
     image: leader3,
     description: `As one of the foremost practitioners of Adaptive Leadership worldwide, Eric Martin has worked to put the tools of meaningful 
       change into the hands of anyone with the courage to use them.Eric has been a trusted leadership advisor, facilitator and trainer to senior executives navigating their defining leadership moments. `,
+  },
+  {
+    name: "Judge Jerlie Luis Requerme",
+    designation:
+      "judge, law professor, and civic leader",
+    image: leader4,
+    description: `
+    Judge Jerlie Luis Requerme is a Philippine judge, law professor, and civic leader with over two decades of experience in the legal 
+    profession since 2003. She currently serves as President of the Philippine Trial Judges League, Inc. (PTJLI), championing judicial 
+    excellence, institutional reforms, and access to justice. A member of the 2020 McCain Global Leaders Cohort, she is a dedicated 
+    advocate for human rights, environmental protection, women and youth empowerment, the appropriate use of technology to increase 
+    access to justice and inclusive governance.
+    `,
+  },
+
+  {
+    name: "Ambassador Michael C. Polt",
+    designation:
+      "diplomat and leadership educator",
+    image: leader5,
+    description: `
+    Ambassador Michael C. Polt is a distinguished American diplomat and leadership educator with more than three decades of experience 
+    in diplomacy, international affairs, public service, and leadership development.Ambassador Polt has been an important influence on Dr. Vimal Kumar’s leadership journey and the leadership philosophy of the International Institute for Social Justice (IISJ). Through his engagement with the McCain Institute’s Next Generation Leaders program, Dr. Kumar was deeply influenced by the principles of character-driven leadership—doing the right thing, the right way, for the right reasons.
+    `,
   },
 ];
 
