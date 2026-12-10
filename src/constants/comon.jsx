@@ -75,7 +75,7 @@ Her guiding philosophy:
     id: 3,
     image: member3,
     name: "Eric",
-    role: "CFO/Treasurer, International Institute for Social Justice (IISJ)",
+    role: "CFO/Treasurer (IISJ)",
     designation: [
       "CFO/Treasurer, International Institute for Social Justice (IISJ)",
     ],
@@ -102,7 +102,7 @@ Her guiding philosophy:
     id: 4,
     image: member4,
     name: "Ashish Kumar",
-    role: "Technical Admin",
+    role: "Technical Admin (IISJ)",
     designation: [
       "Technical Admin, International Institute for Social Justice (IISJ)",
     ],
@@ -392,6 +392,7 @@ import leader3 from "../assets/home/EricLeader.webp";
 export const leaderSectionLeadersData = [
   {
     name: "Dr. Vimal Kumar",
+    // desig: "Founder IISJ/MSC/AVARNA/THE SECOND WIND",
     designation: "Founder IISJ/MSC/AVARNA/THE SECOND WIND",
     image: leader1,
     description: `Dr. Vimal Kumar is a globally recognized social justice leader, institution builder, and lifelong advocate for dignity, equality, 
@@ -401,6 +402,7 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Kajori",
+    // desig: "SECRATARY IISJ DIRECTOR MSC/AVARNA/THE SECOND WIND",
     designation: "SECRATARY IISJ DIRECTOR MSC/AVARNA/THE SECOND WIND",
     image: leader2,
     description: `Kajori is a social impact leader, entrepreneur, and lifelong advocate for women, children, and marginalized communities. 
@@ -410,15 +412,18 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Eric",
-    designation:
-      "CFO/Treasurer, International Institute for Social Justice (IISJ)",
+    // designation:
+    //   "CFO/Treasurer, International Institute for Social Justice (IISJ)",
+      desig:
+      "CFO/Treasurer,(IISJ)",
     image: leader3,
     description: `As one of the foremost practitioners of Adaptive Leadership worldwide, Eric Martin has worked to put the tools of meaningful 
       change into the hands of anyone with the courage to use them.Eric has been a trusted leadership advisor, facilitator and trainer to senior executives navigating their defining leadership moments. `,
   },
   {
     name: "Judge Jerlie Luis Requerme",
-    designation: "Advisory Board IISJ, Judge, law professor, and civic leader",
+    desig: "Advisory Board IISJ",
+    designation: "Judge, law professor, and civic leader",
     image: leader4,
     description: `
     Judge Jerlie Luis Requerme is a Philippine judge, law professor, and civic leader with over two decades of experience in the legal 
@@ -431,7 +436,8 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Ambassador Michael C. Polt",
-    designation: "Advisory Board IISJ, Diplomat and leadership educator",
+    desig: "Advisory Board IISJ",
+    designation: "Diplomat and leadership educator",
     image: leader5,
     description: `
     Ambassador Michael C. Polt is a distinguished American diplomat and leadership educator with more than three decades of experience 

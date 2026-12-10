@@ -1,3 +1,4 @@
+
 import {
   Container,
   Grid,
@@ -359,9 +360,29 @@ function LeaderSection() {
                       {leader.name}
                     </Title>
 
-                    <Text c="rgba(255,255,255,0.9)" fw={500} size="sm" mt={4}>
-                      {leader.designation}
-                    </Text>
+                    {/* OPTIONAL DESIG */}
+                    {leader.desig && (
+                      <Text
+                        c="rgba(255,255,255,0.95)"
+                        fw={700}
+                        size="sm"
+                        mt={5}
+                      >
+                        {leader.desig}
+                      </Text>
+                    )}
+
+                    {/* DESIGNATION - SHOWN BELOW DESIG */}
+                    {leader.designation && (
+                      <Text
+                        c="rgba(255,255,255,0.85)"
+                        fw={500}
+                        size="sm"
+                        mt={4}
+                      >
+                        {leader.designation}
+                      </Text>
+                    )}
                   </Box>
                 </Box>
 
