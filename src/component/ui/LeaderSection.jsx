@@ -22,10 +22,11 @@ import { leaderSectionLeadersData } from "../../constants/comon";
 import leaderImg from "../../assets/home/LeaderImg.jpg";
 
 import { theme } from "../../theme";
+
 function LeaderSection() {
   return (
     <Box
-      py={100}
+      py={{ base: 55, sm: 75, md: 100 }}
       style={{
         background:
           "linear-gradient(135deg, #f8fafc 0%, #ffffff 45%, #fff7ed 100%)",
@@ -33,22 +34,27 @@ function LeaderSection() {
         overflow: "hidden",
       }}
     >
-      {/* 🔥 BACKGROUND BLUR */}
+      {/* BACKGROUND BLUR */}
       <Box
         style={{
           position: "absolute",
           width: 400,
           height: 400,
-          borderRadius: "100%",
+          borderRadius: "50%",
           background: "rgba(249,115,22,0.12)",
           filter: "blur(120px)",
           top: -120,
           right: -100,
+          pointerEvents: "none",
         }}
       />
 
-      <Container size="xl" style={{ position: "relative", zIndex: 2 }}>
-        {/* 🔥 SECTION HEADER */}
+      <Container
+        size="xl"
+        px={{ base: 16, sm: 24, md: 30 }}
+        style={{ position: "relative", zIndex: 2 }}
+      >
+        {/* SECTION HEADER */}
         <motion.div
           initial={{ opacity: 0, y: -40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -56,7 +62,7 @@ function LeaderSection() {
           viewport={{ once: true }}
           style={{
             textAlign: "center",
-            marginBottom: "70px",
+            marginBottom: "clamp(35px, 6vw, 70px)",
           }}
         >
           <Badge color="orange" variant="light" radius="xl" size="lg" mb={18}>
@@ -67,30 +73,38 @@ function LeaderSection() {
             order={2}
             fw={900}
             style={{
-              fontSize: "clamp(34px, 5vw, 58px)",
-              lineHeight: 1.1,
+              fontSize: "clamp(28px, 5vw, 58px)",
+              lineHeight: 1.15,
             }}
           >
             Visionaries Driving
-            <span
-              style={{
-                color: theme.colors.orange[6],
-              }}
-            >
+            <span style={{ color: theme.colors.orange[6] }}>
               {" "}
               Social Change
             </span>
           </Title>
 
-          <Text c="dimmed" mt="lg" size="lg" maw={760} mx="auto" lh={1.9}>
+          <Text
+            c="dimmed"
+            mt="lg"
+            size={{ base: "sm", sm: "md", md: "lg" }}
+            maw={760}
+            mx="auto"
+            lh={1.9}
+            px={{ base: 5, sm: 10 }}
+          >
             Our leadership team combines lived experience, grassroots activism,
             education, and community engagement to create sustainable social
             impact across underserved communities.
           </Text>
         </motion.div>
 
-        {/* 🔥 FEATURED LEADER */}
-        <Grid gutter={50} align="center" mb={90}>
+        {/* FEATURED LEADER */}
+        <Grid
+          gutter={{ base: 25, sm: 35, md: 50 }}
+          align="center"
+          mb={{ base: 55, md: 90 }}
+        >
           {/* LEFT IMAGE */}
           <Grid.Col span={{ base: 12, md: 6 }}>
             <motion.div
@@ -103,35 +117,64 @@ function LeaderSection() {
                 style={{
                   position: "relative",
                   overflow: "hidden",
-                  borderRadius: "34px",
+                  borderRadius: 24,
+                  background: "#f1f5f9",
+                  width: "100%",
                 }}
               >
-                <Image src={leaderImg} radius="34px" h={550} fit="cover" />
+                {/* FULL IMAGE - NO CROPPING */}
+                <Image
+                  src={leaderImg}
+                  alt="Dr. Vimal Kumar"
+                  w="100%"
+                  fit="contain"
+                  radius={24}
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    maxHeight: "650px",
+                    objectFit: "contain",
+                    objectPosition: "center",
+                    display: "block",
+                  }}
+                />
 
+                {/* BOTTOM GRADIENT */}
                 <Overlay
-                  gradient="linear-gradient(180deg, rgba(0,0,0,0) 20%, rgba(0,0,0,0.8) 100%)"
+                  gradient="linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.82) 100%)"
                   opacity={1}
+                  radius={24}
+                  style={{ pointerEvents: "none" }}
                 />
 
                 {/* TEXT OVER IMAGE */}
                 <Box
+                  p={{ base: "md", sm: "xl" }}
                   style={{
                     position: "absolute",
-                    bottom: 30,
-                    left: 30,
+                    bottom: 0,
+                    left: 0,
+                    right: 0,
                     zIndex: 2,
                     color: "white",
                   }}
                 >
-                  <Badge color="orange" variant="filled" radius="xl" mb={12}>
+                  <Badge color="orange" variant="filled" radius="xl" mb={10}>
                     Founder
                   </Badge>
 
-                  <Title order={2} fw={900}>
+                  <Title
+                    order={2}
+                    fw={900}
+                    style={{
+                      fontSize: "clamp(21px, 3vw, 34px)",
+                      lineHeight: 1.2,
+                    }}
+                  >
                     Dr. Vimal Kumar
                   </Title>
 
-                  <Text mt={4} c="rgba(255,255,255,0.85)">
+                  <Text mt={5} c="rgba(255,255,255,0.9)" size="sm">
                     CEO & Founder
                   </Text>
                 </Box>
@@ -148,18 +191,18 @@ function LeaderSection() {
               viewport={{ once: true }}
             >
               <Paper
-                radius="34px"
-                p="45px"
+                radius={{ base: 22, md: 34 }}
+                p={{ base: "lg", sm: "xl", md: 45 }}
                 shadow="xl"
                 style={{
-                  background: "rgba(255,255,255,0.85)",
+                  background: "rgba(255,255,255,0.88)",
                   backdropFilter: "blur(18px)",
                   border: "1px solid rgba(255,255,255,0.6)",
                 }}
               >
-                <Stack gap="xl">
+                <Stack gap={{ base: "lg", md: "xl" }}>
                   <ThemeIcon
-                    size={70}
+                    size={{ base: 55, md: 70 }}
                     radius="100%"
                     variant="light"
                     color="orange"
@@ -168,24 +211,22 @@ function LeaderSection() {
                   </ThemeIcon>
 
                   <Text
-                    size="xl"
+                    size={{ base: "md", sm: "lg", md: "xl" }}
                     fw={500}
-                    lh={2}
-                    style={{
-                      fontStyle: "italic",
-                    }}
+                    lh={1.9}
+                    style={{ fontStyle: "italic" }}
                   >
                     “Leadership is not about power — it is about creating
                     dignity, opportunity, and justice for communities that have
                     been unheard for generations.”
                   </Text>
 
-                  <Text c="dimmed" lh={2} size="lg">
+                  <Text c="dimmed" lh={2} size={{ base: "sm", sm: "md" }}>
                     Dr. Vimal Kumar has dedicated his life to advocating for
                     marginalized communities and building movements that
                     challenge systemic inequality. Through grassroots
                     leadership, education, and policy advocacy, he continues to
-                    inspire thousands of young changemakers across world.
+                    inspire thousands of young changemakers across the world.
                   </Text>
 
                   <Group
@@ -195,6 +236,7 @@ function LeaderSection() {
                     rel="noopener noreferrer"
                     mt="md"
                     gap="md"
+                    wrap="nowrap"
                     style={{
                       textDecoration: "none",
                       cursor: "pointer",
@@ -209,7 +251,7 @@ function LeaderSection() {
                       <FaLinkedin size={18} />
                     </ThemeIcon>
 
-                    <div>
+                    <Box>
                       <Text fw={700} c="dark">
                         Connect With Leadership
                       </Text>
@@ -217,7 +259,7 @@ function LeaderSection() {
                       <Text size="sm" c="dimmed">
                         Learn more about our mission
                       </Text>
-                    </div>
+                    </Box>
                   </Group>
                 </Stack>
               </Paper>
@@ -225,24 +267,27 @@ function LeaderSection() {
           </Grid.Col>
         </Grid>
 
-        {/* 🔥 LEADERSHIP CARDS */}
-        <SimpleGrid cols={{ base: 1, sm: 2, md: 3 }} spacing="xl">
+        {/* LEADERSHIP CARDS */}
+        <SimpleGrid
+          cols={{ base: 1, xs: 1, sm: 2, md: 3 }}
+          spacing={{ base: "lg", sm: "xl" }}
+          verticalSpacing="xl"
+        >
           {leaderSectionLeadersData.map((leader, index) => (
             <motion.div
-              key={index}
+              key={leader.id || index}
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{
                 duration: 0.6,
-                delay: index * 0.15,
+                delay: index * 0.12,
               }}
               viewport={{ once: true }}
-              whileHover={{
-                y: -12,
-              }}
+              whileHover={{ y: -7 }}
+              style={{ height: "100%" }}
             >
               <Card
-                radius="30px"
+                radius={{ base: 20, sm: 26, md: 30 }}
                 p={0}
                 shadow="xl"
                 style={{
@@ -250,39 +295,86 @@ function LeaderSection() {
                   background: "white",
                   border: "1px solid rgba(0,0,0,0.05)",
                   height: "100%",
+                  display: "flex",
+                  flexDirection: "column",
                 }}
               >
-                {/* IMAGE */}
+                {/* IMAGE - FULL IMAGE VISIBLE */}
                 <Box
                   style={{
                     position: "relative",
+                    width: "100%",
+                    background: "#f1f5f9",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
                     overflow: "hidden",
                   }}
                 >
-                  <Image src={leader.image} height={400} fit="cover" />
-                  {/* OVERLAY CONTENT */}
+                  <Image
+                    src={leader.image}
+                    alt={leader.name}
+                    w="100%"
+                    fit="contain"
+                    style={{
+                      width: "100%",
+                      height: "auto",
+                      maxHeight: "450px",
+                      objectFit: "contain",
+                      objectPosition: "center",
+                    }}
+                  />
+
+                  {/* IMAGE GRADIENT */}
                   <Box
                     style={{
                       position: "absolute",
-                      bottom: 25,
-                      left: 25,
+                      inset: 0,
+                      background:
+                        "linear-gradient(180deg, transparent 45%, rgba(0,0,0,0.8) 100%)",
+                      pointerEvents: "none",
+                    }}
+                  />
+
+                  {/* OVERLAY CONTENT */}
+                  <Box
+                    p={{ base: "md", sm: "lg" }}
+                    style={{
+                      position: "absolute",
+                      bottom: 0,
+                      left: 0,
+                      right: 0,
                       zIndex: 2,
                       color: "white",
                     }}
                   >
-                    <Title order={3} fw={800}>
+                    <Title
+                      order={3}
+                      fw={800}
+                      style={{
+                        fontSize: "clamp(18px, 2.5vw, 25px)",
+                        lineHeight: 1.3,
+                      }}
+                    >
                       {leader.name}
                     </Title>
 
-                    <Text c="rgba(255,255,255,0.85)" fw={500}>
+                    <Text c="rgba(255,255,255,0.9)" fw={500} size="sm" mt={4}>
                       {leader.designation}
                     </Text>
                   </Box>
                 </Box>
 
                 {/* CONTENT */}
-                <Box p="xl">
-                  <Text c="dimmed" lh={1.9}>
+                <Box
+                  p={{ base: "md", sm: "xl" }}
+                  style={{
+                    flex: 1,
+                    display: "flex",
+                    flexDirection: "column",
+                  }}
+                >
+                  <Text c="dimmed" lh={1.9} size="sm">
                     {leader.description}
                   </Text>
 

@@ -386,7 +386,7 @@ export const homeServicesSectionData = [
 
 import leader1 from "../assets/pages/VimalLeaderNew.jpeg";
 import leader2 from "../assets/pages/kaoriLeaderNew.jpeg";
-import leader4 from "../assets/pages/Jerlie_judge_pic.jpeg";
+import leader4 from "../assets/pages/Jerlie_judge_pic_1.jpeg";
 import leader5 from "../assets/pages/polt.png";
 import leader3 from "../assets/home/EricLeader.webp";
 export const leaderSectionLeadersData = [
