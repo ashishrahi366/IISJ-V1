@@ -22,7 +22,7 @@ export const teamMembers = [
     id: 1,
     image: member1,
     name: "Vimal Kumar",
-    role: "Founder Director, MSC,",
+    role: "Founder IISJ/MSC/AVARNA/THE SECOND WIND",
     designation: [
       "Founder Director, MSC",
       "Founder Director, Avarna Education and Training Foundation",
@@ -46,7 +46,7 @@ His philosophy is simple yet profound:
     id: 2,
     image: member2,
     name: "Kajori",
-    role: "Director, MSC",
+    role: "SECRATARY IISJ DIRECTOR MSC/AVARNA/THE SECOND WIND",
     designation: [
       "Director, MSC",
       "Founder Director, Avarna Education and Training Foundation",
@@ -98,29 +98,6 @@ Her guiding philosophy:
     `,
     linkedin: "https://www.linkedin.com/in/ericrogermartin/",
   },
-//   {
-//     id: 4,
-//     image: member4,
-//     name: "Mritunjay Kumar",
-//     role: "Technical Admin",
-//     designation: [
-//       "documentary photographer, filmmaker, visual artist and development communication practitioner",
-//     ],
-//     desc: `Mritunjay Kumar is a documentary photographer, filmmaker, visual artist and development communication practitioner working at the intersection of people, place and social change.`,
-//     longDescription: `
-// Ashish is a dedicated Technology Volunteer and Technical Lead at the International Institute for Social Justice (IISJ), where he oversees
-// the organization's website development, digital platforms, and core technical infrastructure. He plays a key role in designing, 
-// developing, and maintaining technology solutions that enhance IISJ's ability to connect with communities, partners, supporters worldwide.
-
-// By combining technology with purpose, Ashish helps transform ideas into accessible digital experiences that strengthen community 
-// engagement, expand outreach, and support the flagship initiatives of IISJ—including the Movement for Scavenger Community (MSC), 
-// Avarna Education & Training Foundation.
-// His contribution reflects the belief that technology can be a powerful force for social change, enabling organizations to reach more
-// people, inspire collective action, and create lasting impact. Through his voluntary service, Ashish demonstrates how professional
-// skills can be used to empower communities and support a more inclusive, equitable, and just society.
-// `,
-//     linkedin: "https://www.linkedin.com/in/",
-//   },
   {
     id: 4,
     image: member4,
