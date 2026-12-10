@@ -74,41 +74,183 @@ engineering in electronics and masters in climate change and sustainability.`,
     
   ];
 
+  // return (
+  //   <Box
+  //     py={120}
+  //     style={{
+  //       background: "linear-gradient(180deg,#ffffff 0%,#f8fafc 100%)",
+  //     }}
+  //   >
+  //     <Container size="xl">
+  //       <Stack align="center" mb={70}>
+  //         <Badge color="orange" size="lg" radius="xl" variant="light">
+  //           Advisory Board
+  //         </Badge>
+
+  //         <Title
+  //           ta="center"
+  //           fw={900}
+  //           style={{
+  //             fontSize: "clamp(34px,5vw,58px)",
+  //           }}
+  //         >
+  //           Advisors & Board Members
+  //         </Title>
+
+  //         <Text ta="center" maw={850} size="lg" c="dimmed" lh={1.8}>
+  //           Our advisory board brings together distinguished leaders,
+  //           researchers, educators, entrepreneurs, and social justice advocates
+  //           who help guide the vision and strategic direction of IISJ.
+  //         </Text>
+  //       </Stack>
+
+  //       <SimpleGrid cols={{ base: 1, sm: 2, lg: 4 }} spacing="xl">
+  //         {advisoryBoardData.map((member, index) => (
+  //           <MotionCard
+  //             key={member.id}
+  //             radius={30}
+  //             p={0}
+  //             shadow="md"
+  //             initial={{ opacity: 0, y: 40 }}
+  //             whileInView={{ opacity: 1, y: 0 }}
+  //             transition={{
+  //               duration: 0.5,
+  //               delay: index * 0.05,
+  //             }}
+  //             viewport={{ once: true }}
+  //             whileHover={{
+  //               y: -8,
+  //             }}
+  //             style={{
+  //               overflow: "hidden",
+  //               background: "#fff",
+  //               border: "1px solid rgba(0,0,0,0.06)",
+  //               boxShadow: "0 20px 50px rgba(0,0,0,0.06)",
+  //               height: "100%",
+  //             }}
+  //           >
+  //             {/* LARGE IMAGE */}
+
+  //             <Box
+  //               style={{
+  //                 position: "relative",
+  //               }}
+  //             >
+  //               <Image src={member.image} h={220} fit="cover" />
+
+  //               {/* DESIGNATION BADGE */}
+
+  //               <Badge
+  //                 radius="xl"
+  //                 color="orange"
+  //                 size="md"
+  //                 style={{
+  //                   position: "absolute",
+  //                   bottom: 15,
+  //                   left: 15,
+  //                   backdropFilter: "blur(10px)",
+  //                 }}
+  //               >
+  //                 Advisory Board
+  //               </Badge>
+  //             </Box>
+
+  //             {/* CONTENT */}
+
+  //             <Box p="lg">
+  //               <Title order={4} fw={800} lineClamp={2} mb={6}>
+  //                 {member.name}
+  //               </Title>
+
+  //               <Text size="sm" fw={700} c="orange.6" lineClamp={2} mb="sm">
+  //                 {member.designation}
+  //               </Text>
+
+  //               <Text size="sm" c="dimmed" lh={1.7} lineClamp={3}>
+  //                 {member.desc}
+  //               </Text>
+
+  //               <Group justify="space-between" mt="lg">
+  //                 <Text size="xs" fw={700} c="gray.6">
+  //                 MSC / Avarna advisory board 
+  //                 </Text>
+
+  //                 <ActionIcon
+  //                   component="a"
+  //                   href={member.linkedin}
+  //                   target="_blank"
+  //                   rel="noopener noreferrer"
+  //                   size={44}
+  //                   radius="xl"
+  //                   variant="gradient"
+  //                   gradient={{
+  //                     from: "blue",
+  //                     to: "cyan",
+  //                   }}
+  //                 >
+  //                   <FaLinkedinIn size={18} />
+  //                 </ActionIcon>
+  //               </Group>
+  //             </Box>
+  //           </MotionCard>
+  //         ))}
+  //       </SimpleGrid>
+  //     </Container>
+  //   </Box>
+  // );
+
+
+
   return (
     <Box
-      py={120}
+      py={{ base: 60, sm: 80, md: 120 }}
       style={{
         background: "linear-gradient(180deg,#ffffff 0%,#f8fafc 100%)",
+        overflow: "hidden",
       }}
     >
-      <Container size="xl">
-        <Stack align="center" mb={70}>
+      <Container size="xl" px={{ base: 16, sm: 24, md: 30 }}>
+        {/* SECTION HEADER */}
+        <Stack align="center" mb={{ base: 40, md: 70 }} gap="md">
           <Badge color="orange" size="lg" radius="xl" variant="light">
             Advisory Board
           </Badge>
-
+  
           <Title
             ta="center"
             fw={900}
             style={{
-              fontSize: "clamp(34px,5vw,58px)",
+              fontSize: "clamp(28px, 5vw, 58px)",
+              lineHeight: 1.15,
             }}
           >
             Advisors & Board Members
           </Title>
-
-          <Text ta="center" maw={850} size="lg" c="dimmed" lh={1.8}>
+  
+          <Text
+            ta="center"
+            maw={850}
+            size={{ base: "sm", sm: "md", md: "lg" }}
+            c="dimmed"
+            lh={1.8}
+            px={{ base: 5, sm: 15 }}
+          >
             Our advisory board brings together distinguished leaders,
             researchers, educators, entrepreneurs, and social justice advocates
             who help guide the vision and strategic direction of IISJ.
           </Text>
         </Stack>
-
-        <SimpleGrid cols={{ base: 1, sm: 2, lg: 4 }} spacing="xl">
+  
+        {/* ADVISORY BOARD GRID */}
+        <SimpleGrid
+          cols={{ base: 1, xs: 1, sm: 2, md: 3, lg: 4 }}
+          spacing={{ base: "lg", sm: "xl" }}
+          verticalSpacing={{ base: "lg", sm: "xl" }}
+        >
           {advisoryBoardData.map((member, index) => (
             <MotionCard
               key={member.id}
-              radius={30}
+              radius={{ base: 20, sm: 26, md: 30 }}
               p={0}
               shadow="md"
               initial={{ opacity: 0, y: 40 }}
@@ -119,78 +261,125 @@ engineering in electronics and masters in climate change and sustainability.`,
               }}
               viewport={{ once: true }}
               whileHover={{
-                y: -8,
+                y: -6,
               }}
               style={{
                 overflow: "hidden",
                 background: "#fff",
                 border: "1px solid rgba(0,0,0,0.06)",
-                boxShadow: "0 20px 50px rgba(0,0,0,0.06)",
+                boxShadow: "0 15px 40px rgba(0,0,0,0.06)",
                 height: "100%",
+                display: "flex",
+                flexDirection: "column",
               }}
             >
-              {/* LARGE IMAGE */}
-
+              {/* RESPONSIVE IMAGE */}
               <Box
                 style={{
                   position: "relative",
+                  width: "100%",
+                  height: "auto",
+                  minHeight: 220,
+                  background: "#f4f6f8",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  overflow: "hidden",
                 }}
               >
-                <Image src={member.image} h={220} fit="cover" />
-
+                <Image
+                  src={member.image}
+                  alt={member.name}
+                  fit="contain"
+                  w="100%"
+                  h="100%"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    maxHeight: "380px",
+                    objectFit: "contain",
+                    objectPosition: "center",
+                    display: "block",
+                  }}
+                />
+  
                 {/* DESIGNATION BADGE */}
-
                 <Badge
                   radius="xl"
                   color="orange"
                   size="md"
                   style={{
                     position: "absolute",
-                    bottom: 15,
-                    left: 15,
+                    bottom: 12,
+                    left: 12,
                     backdropFilter: "blur(10px)",
+                    boxShadow: "0 4px 12px rgba(0,0,0,0.12)",
                   }}
                 >
                   Advisory Board
                 </Badge>
               </Box>
-
+  
               {/* CONTENT */}
-
-              <Box p="lg">
-                <Title order={4} fw={800} lineClamp={2} mb={6}>
+              <Box
+                p={{ base: "md", sm: "lg" }}
+                style={{
+                  flex: 1,
+                  display: "flex",
+                  flexDirection: "column",
+                }}
+              >
+                <Title
+                  order={4}
+                  fw={800}
+                  lineClamp={2}
+                  mb={6}
+                  style={{
+                    fontSize: "clamp(16px, 2vw, 19px)",
+                    lineHeight: 1.4,
+                  }}
+                >
                   {member.name}
                 </Title>
-
-                <Text size="sm" fw={700} c="orange.6" lineClamp={2} mb="sm">
+  
+                <Text
+                  size="sm"
+                  fw={700}
+                  c="orange.6"
+                  lineClamp={3}
+                  mb="sm"
+                >
                   {member.designation}
                 </Text>
-
-                <Text size="sm" c="dimmed" lh={1.7} lineClamp={3}>
+  
+                <Text size="sm" c="dimmed" lh={1.7} lineClamp={4}>
                   {member.desc}
                 </Text>
-
-                <Group justify="space-between" mt="lg">
-                  <Text size="xs" fw={700} c="gray.6">
-                  MSC / Avarna advisory board 
-                  </Text>
-
-                  <ActionIcon
-                    component="a"
-                    href={member.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    size={44}
-                    radius="xl"
-                    variant="gradient"
-                    gradient={{
-                      from: "blue",
-                      to: "cyan",
-                    }}
-                  >
-                    <FaLinkedinIn size={18} />
-                  </ActionIcon>
-                </Group>
+  
+                <Box mt="auto">
+                  <Group justify="space-between" mt="lg" wrap="nowrap">
+                    <Text size="xs" fw={700} c="gray.6">
+                      MSC / Avarna advisory board
+                    </Text>
+  
+                    <ActionIcon
+                      component="a"
+                      href={member.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      size={42}
+                      radius="xl"
+                      variant="gradient"
+                      gradient={{
+                        from: "blue",
+                        to: "cyan",
+                      }}
+                      aria-label={`LinkedIn profile of ${member.name}`}
+                    >
+                      <FaLinkedinIn size={18} />
+                    </ActionIcon>
+                  </Group>
+                </Box>
               </Box>
             </MotionCard>
           ))}
@@ -198,4 +387,9 @@ engineering in electronics and masters in climate change and sustainability.`,
       </Container>
     </Box>
   );
+  
+
 }
+
+
+
