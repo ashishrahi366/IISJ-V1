@@ -418,7 +418,7 @@ export const leaderSectionLeadersData = [
   },
   {
     name: "Judge Jerlie Luis Requerme",
-    designation: "Judge, law professor, and civic leader",
+    designation: "Advisory Board IISJ, Judge, law professor, and civic leader",
     image: leader4,
     description: `
     Judge Jerlie Luis Requerme is a Philippine judge, law professor, and civic leader with over two decades of experience in the legal 
@@ -431,7 +431,7 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Ambassador Michael C. Polt",
-    designation: "Diplomat and leadership educator",
+    designation: "Advisory Board IISJ, Diplomat and leadership educator",
     image: leader5,
     description: `
     Ambassador Michael C. Polt is a distinguished American diplomat and leadership educator with more than three decades of experience 
