@@ -20,7 +20,7 @@ import {
   FaGraduationCap,
 } from "react-icons/fa";
 import { useMediaQuery } from "@mantine/hooks";
-import IISJ_OMG from "../../../assets/home/IISJ_OMG.jpeg";
+import IISJ_OMG from "../../../assets/home/IISJ_OMG_1.jpeg";
 
 const MotionBox = motion(Box);
 

@@ -13,7 +13,7 @@ import mvv2 from "../assets/pages/mvv2.webp";
 
 
 
-import IISJ_OMG from "../assets/home/IISJ_OMG.jpeg";
+import IISJ_OMG from "../assets/home/IISJ_OMG_1.jpeg";
 import imapcted from "../assets/MSC/imapcted.webp";
 
 export const communityGallery = [

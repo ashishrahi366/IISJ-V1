@@ -415,7 +415,7 @@ import leader3 from "../assets/home/EricLeader.webp";
 export const leaderSectionLeadersData = [
   {
     name: "Dr. Vimal Kumar",
-    designation: "Founder Director, MSC",
+    designation: "Founder IISJ/MSC/AVARNA/THE SECOND WIND",
     image: leader1,
     description: `Dr. Vimal Kumar is a globally recognized social justice leader, institution builder, and lifelong advocate for dignity, equality, 
     and human rights. Born into a family of sanitation workers, his journey from a caste-oppressed settlement to international 
@@ -424,7 +424,7 @@ export const leaderSectionLeadersData = [
 
   {
     name: "Kajori",
-    designation: "Director, MSC",
+    designation: "SECRATARY IISJ DIRECTOR MSC/AVARNA/THE SECOND WIND",
     image: leader2,
     description: `Kajori is a social impact leader, entrepreneur, and lifelong advocate for women, children, and marginalized communities. 
     she has dedicated her career to creating sustainable livelihood opportunities, 

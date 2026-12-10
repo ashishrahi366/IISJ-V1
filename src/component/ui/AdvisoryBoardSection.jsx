@@ -172,7 +172,7 @@ engineering in electronics and masters in climate change and sustainability.`,
 
                 <Group justify="space-between" mt="lg">
                   <Text size="xs" fw={700} c="gray.6">
-                    IISJ Advisory Council
+                  MSC / Avarna advisory board 
                   </Text>
 
                   <ActionIcon
